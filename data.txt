@@ -1,0 +1,3 @@
+Retrieval-Augmented Generation (RAG) is a technique that connects large language models (LLMs) to external, up-to-date knowledge sources—like documents, databases, or company files—before they generate an answer. 
+Instead of relying solely on static training data and risking outdated or made-up responses, a RAG system converts external data into searchable embeddings, retrieves the most relevant passages for a user's query, and passes that context into the LLM's prompt. 
+This makes answers more accurate, grounded, and verifiable with source citations while avoiding the high cost of retraining the model.
